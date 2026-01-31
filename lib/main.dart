@@ -6,7 +6,6 @@ import 'game/drinking_game.dart';
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
   
-  // Khóa màn hình ở chế độ dọc
   SystemChrome.setPreferredOrientations([
     DeviceOrientation.portraitUp,
     DeviceOrientation.portraitDown,
@@ -21,11 +20,6 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Simulate Drinking',
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
-        useMaterial3: true,
-      ),
       home: const GameScreen(),
       debugShowCheckedModeBanner: false,
     );
