@@ -1,8 +1,6 @@
 import 'dart:async';
 import 'dart:math' as math;
-import 'package:flame/components.dart';
 import 'package:flame/game.dart';
-import 'package:flutter/material.dart';
 import '../components/water_component.dart';
 import '../components/topping_component.dart';
 import '../components/sensor_manager.dart';
